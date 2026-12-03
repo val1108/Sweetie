@@ -11,7 +11,7 @@ body{
     justify-content:center;
     align-items:center;
     background:radial-gradient(circle at center,#2b1055,#120026);
-    font-family:"Pixelify Sans", sans-serif;
+    font-family:"VT323", monospace;
     overflow:hidden;
 }
 #respuesta,

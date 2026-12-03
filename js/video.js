@@ -1,22 +1,11 @@
-const video = document.getElementById("intro-video");
 const screen = document.querySelector(".video-screen");
-let isTransitioning = false;
+const message = document.querySelector(".intro-message");
 
-video.volume = 1;
+message.addEventListener("animationend", (event) => {
+    if (event.animationName !== "introMessage") return;
 
-video.play().catch(() => {
-    document.body.addEventListener("pointerdown", () => {
-        video.play();
-    }, { once: true });
-});
-
-video.addEventListener("ended", () => {
-    if (isTransitioning) return;
-
-    isTransitioning = true;
     screen.classList.add("is-fading");
-
     setTimeout(() => {
         window.location.href = "calendario.html";
     }, 1200);
-});
+}, { once: true });

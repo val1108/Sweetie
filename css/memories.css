@@ -8,7 +8,7 @@ body {
     min-height: 100dvh;
     overflow: hidden;
     background: radial-gradient(circle at center, #32136a 0%, #120026 75%);
-    font-family: "Pixelify Sans", sans-serif;
+    font-family: "VT323", monospace;
     animation: memoriesReveal 1.2s ease both;
 }
 
@@ -40,7 +40,7 @@ body {
     font-size: clamp(1.7rem, 5vw, 3.5rem);
     line-height: 1.45;
     text-align: center;
-    font-family: "Pixelify Sans", sans-serif;
+    font-family: "VT323", monospace;
     font-style: normal;
     opacity: 0;
     filter: blur(12px);
@@ -55,7 +55,7 @@ body {
     max-width: 90%;
     margin: 0 auto;
     color: rgba(255, 255, 255, 0.8);
-    font: 0.95rem/1.5 "Pixelify Sans", sans-serif;
+    font: 0.95rem/1.5 "VT323", monospace;
     text-align: center;
 }
 
