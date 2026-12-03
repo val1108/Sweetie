@@ -2,14 +2,10 @@ const preguntas = [
   {
     pregunta: "El pueblito mágico donde todo comenzó...",
     respuesta: "Subachoque"
-  }/*,
+  },
   {
     pregunta: "¿Qué decía la primer etiqueta que me diste?",
     respuesta: "TQM"
-  },
-  {
-    pregunta: "¿Quién duerme con un peluche? (Name)",
-    respuesta: "Samuel"
   },
   {
     pregunta: "¿Quién dijo te amo primero? (Name)",
@@ -22,7 +18,7 @@ const preguntas = [
   {
     pregunta: "¿Quien es un nino mimado? (Name)",
     respuesta: "Samuel"
-  }*/
+  }
 ];
 
 let indiceActual = 0;
