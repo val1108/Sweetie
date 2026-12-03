@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/memories.css">
+    <title>Memories</title>
+</head>
+<body>
+    <main class="memories-screen">
+        <p class="memory-message">
+            Qué dulces son las primeras veces, y aunque no se repiten... si se pueden recordar...
+        </p>
+        <button id="next-button" class="next-button" type="button" aria-label="Iniciar música" hidden>
+            <img src="./multimedia/next.png" alt="">
+        </button>
+        <p id="audio-notice" class="audio-notice" role="status" aria-live="polite" hidden></p>
+        <audio id="background-music" src="./multimedia/memories.mp3" preload="auto"></audio>
+    </main>
+    <script src="./js/memories.js"></script>
+</body>
+</html>

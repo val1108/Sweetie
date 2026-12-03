@@ -34,6 +34,10 @@ const events = [
 const month = document.getElementById("month");
 const timeline = document.getElementById("timeline");
 const phrase = document.getElementById("phrase");
+let counterInterval;
+let finalCounterMessageTimeout;
+let memoriesRedirectTimeout;
+
 function createCounter(){
 
     const counter = document.getElementById("counter");
@@ -51,7 +55,7 @@ function createCounter(){
     const numberElement =
         document.getElementById("days-number");
 
-    const interval = setInterval(() => {
+    counterInterval = setInterval(() => {
 
     currentDay += 4;
 
@@ -61,18 +65,29 @@ function createCounter(){
 
         numberElement.textContent = currentDay+" días";
 
-        clearInterval(interval);
+        clearInterval(counterInterval);
 
-        setTimeout(() => {
+        finalCounterMessageTimeout = setTimeout(() => {
+            if(current !== events.length - 1) return;
 
-            document.querySelector(".love-counter")
-                .insertAdjacentHTML(
+            const loveCounter = document.querySelector(".love-counter");
+
+            if(loveCounter){
+                loveCounter.insertAdjacentHTML(
                     "beforeend",
                     `<p class="final-message">
                     desde que comenzó nuestra historia ❤️
                     </p>`
                 );
+            }
 
+            memoriesRedirectTimeout = setTimeout(() => {
+                if(current !== events.length - 1) return;
+                document.body.classList.add("is-leaving");
+                memoriesRedirectTimeout = setTimeout(() => {
+                    window.location.href = "memories.html";
+                }, 1000);
+            }, 2200);
         }, 800);
 
         return;
@@ -123,6 +138,9 @@ function render() {
 
     }else{
 
+        clearInterval(counterInterval);
+        clearTimeout(finalCounterMessageTimeout);
+        clearTimeout(memoriesRedirectTimeout);
         counter.style.display = "none";
         counter.innerHTML = "";
         delete counter.dataset.started;

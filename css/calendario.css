@@ -11,8 +11,33 @@ body{
     justify-content:center;
     align-items:center;
     background:radial-gradient(circle at center,#2b1055,#120026);
-    font-family:"DynaPuff", cursive;
+    font-family:"Pixelify Sans", sans-serif;
     overflow:hidden;
+    animation:calendarReveal 1.2s ease both;
+    transition:opacity 1s ease, filter 1s ease;
+}
+
+body.is-leaving{
+    opacity:0;
+    filter:blur(16px);
+}
+
+@keyframes calendarReveal{
+    from{
+        opacity:0;
+        filter:blur(16px);
+    }
+    to{
+        opacity:1;
+        filter:blur(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    body{
+        animation-duration:0.01ms;
+        transition-duration:0.01ms;
+    }
 }
 
 /* CONTENEDOR GENERAL */

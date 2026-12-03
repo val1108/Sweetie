@@ -2,7 +2,7 @@ const preguntas = [
   {
     pregunta: "El pueblito mágico donde todo comenzó...",
     respuesta: "Subachoque"
-  },
+  }/*,
   {
     pregunta: "¿Qué decía la primer etiqueta que me diste?",
     respuesta: "TQM"
@@ -22,7 +22,7 @@ const preguntas = [
   {
     pregunta: "¿Quien es un nino mimado? (Name)",
     respuesta: "Samuel"
-  }
+  }*/
 ];
 
 let indiceActual = 0;
@@ -69,7 +69,7 @@ function validarRespuesta() {
       mensaje.textContent =
         "🎉¡Bienvenido Samu❤️!";
         setTimeout(() => {
-            window.location.href = "calendario.html";       
+            window.location.href = "video.html";
         }, 2000);
     }
   } else {
