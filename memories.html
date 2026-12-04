@@ -17,6 +17,52 @@
         <button id="next-button" class="next-button" type="button" aria-label="Iniciar música" hidden>
             <img src="./multimedia/next.png" alt="">
         </button>
+        <div id="contenido_columna">
+<section id="memory-frame" class="memory-frame" aria-labelledby="frame-title" hidden>
+            <span class="frame-corner top-left" aria-hidden="true"></span>
+            <span class="frame-corner top-right" aria-hidden="true"></span>
+            <span class="frame-corner bottom-left" aria-hidden="true"></span>
+            <span class="frame-corner bottom-right" aria-hidden="true"></span>
+            <h1 id="frame-title">SLOT 01 - CITA #1</h1>
+            <div class="frame-content">
+                <div class="photo-gallery">
+                    <img
+                        id="memory-photo"
+                        class="memory-photo"
+                        src="./multimedia/PV1.JPG"
+                        alt="Recuerdo PV1: dos personas bajo un árbol"
+                    >
+                    <span id="photo-position" class="photo-position" aria-live="polite">01 / 02</span>
+                    <span id="photo-error" class="photo-error" role="status" aria-live="polite" hidden></span>
+                </div>
+                <div class="memory-details">
+                    <p class="location">Ubicación: <span id="photo-location">Parque</span></p>
+                    <p id="photo-caption" class="photo-caption">Un día al aire libre.</p>
+                    <div class="frame-stats">
+                        <p class="stat">
+                            <span>FELICIDAD:</span>
+                            <strong id="photo-happiness">100%</strong>
+                        </p>
+                        <p class="stat date-stat">
+                            <span>DATE:</span>
+                            <strong id="photo-date">8 bits</strong>
+                            <span class="pixel-heart" aria-hidden="true"></span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <nav id="photo-navigation" class="photo-navigation" aria-label="Navegar entre fotos" hidden>
+            <button id="previous-photo" class="photo-control photo-control--previous" type="button" aria-label="Foto anterior">
+                <img src="./multimedia/next_pixel.png" alt="">
+            </button>
+            <button id="next-photo" class="photo-control" type="button" aria-label="Foto siguiente">
+                <img src="./multimedia/next_pixel.png" alt="">
+            </button>
+        </nav>
+        </div>
+        
+        
         <p id="audio-notice" class="audio-notice" role="status" aria-live="polite" hidden></p>
         <audio id="background-music" src="./multimedia/memories.mp3" preload="auto"></audio>
     </main>
